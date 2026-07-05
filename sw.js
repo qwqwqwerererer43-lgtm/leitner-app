@@ -1,6 +1,6 @@
-const cacheName = 'leitner-v1';
+const cacheName = 'leitner-v2';
 const staticAssets = [
-  './leitner.html',
+  './index.html',
   './manifest.json',
   './icon.png'
 ];
