@@ -1,7 +1,7 @@
 {
   "name": "Leitner Task Tracker",
   "short_name": "Leitner",
-  "start_url": "./leitner.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F8F9FA",
   "theme_color": "#0F9D58",
